@@ -27,7 +27,7 @@ jobs:
         shell: bash
         run: |
           npm pack --pack-destination "$RUNNER_TEMP"
-          npm i -g --prefix "$RUNNER_TEMP/prefix" "$RUNNER_TEMP"/agent-sh-chrome-bridge-*.tgz
+          npm i -g --prefix "$RUNNER_TEMP/prefix" "$RUNNER_TEMP"/avifen-chrome-bridge-*.tgz
           export HOME="$RUNNER_TEMP/home" AGENT_CHROME_BRIDGE_HOST_DIR="$RUNNER_TEMP/hosts"
           "$RUNNER_TEMP/prefix/bin/agent-chrome-bridge" setup --no-mcp
           test -x "$HOME/.local/share/agent-chrome-bridge/app/bin/native-host-launcher.sh"

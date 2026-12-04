@@ -29,7 +29,7 @@ Commands:
   help         Show this help.
 
 Quick start:
-  npx @agent-sh/chrome-bridge@latest setup
+  npx @avifen/chrome-bridge@latest setup
 `;
 
 function runNode(script, args = [], { quiet = false } = {}) {
