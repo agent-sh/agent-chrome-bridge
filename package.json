@@ -1,5 +1,5 @@
 {
-  "name": "@agent-sh/chrome-bridge",
+  "name": "@avifen/chrome-bridge",
   "version": "0.9.0",
   "description": "Let Claude Code, Codex and other MCP agents drive your real Chrome: your tabs, logins and profile, via an extension, native messaging and one shared MCP server.",
   "license": "MIT",

@@ -1,6 +1,6 @@
 # Agent Chrome Bridge
 
-[![npm](https://img.shields.io/npm/v/@agent-sh/chrome-bridge)](https://www.npmjs.com/package/@agent-sh/chrome-bridge)
+[![npm](https://img.shields.io/npm/v/@avifen/chrome-bridge)](https://www.npmjs.com/package/@avifen/chrome-bridge)
 [![CI](https://github.com/agent-sh/agent-chrome-bridge/actions/workflows/ci.yml/badge.svg)](https://github.com/agent-sh/agent-chrome-bridge/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
@@ -51,8 +51,10 @@ About two minutes.
 **1. Install**
 
 ```bash
-npx @agent-sh/chrome-bridge@latest setup
+npx @avifen/chrome-bridge@latest setup
 ```
+
+From the next npm release the package is `@avifen/chrome-bridge`. The old name, `@agent-sh/chrome-bridge`, stays at 0.9.0.
 
 `setup` does three things, and is safe to re-run:
 
@@ -67,7 +69,7 @@ npx @agent-sh/chrome-bridge@latest setup
 
 Options: `--claude` or `--codex` to register with one client only, `--no-mcp` to skip registration, `--force-mcp` to replace existing entries. Existing entries are left alone by default, so per-tool approval settings you already configured survive.
 
-Prefer a global install? `npm i -g @agent-sh/chrome-bridge && agent-chrome-bridge setup` does the same thing.
+Prefer a global install? `npm i -g @avifen/chrome-bridge && agent-chrome-bridge setup` does the same thing.
 
 **2. Load the extension**
 
@@ -78,7 +80,7 @@ Prefer a global install? `npm i -g @agent-sh/chrome-bridge && agent-chrome-bridg
 **3. Check it**
 
 ```bash
-npx @agent-sh/chrome-bridge doctor
+npx @avifen/chrome-bridge doctor
 ```
 
 Look for `"extensionConnected": true` and matching versions for every component. Then restart your agent (in Claude Code, `/mcp` reconnects) and ask it to call `chrome_health`.
@@ -267,7 +269,7 @@ Start with `agent-chrome-bridge doctor`; its `nativeMessaging` section shows whe
 ## Updating
 
 ```bash
-npx @agent-sh/chrome-bridge@latest setup
+npx @avifen/chrome-bridge@latest setup
 ```
 
 Then click reload on the extension in `chrome://extensions` and restart your agents. The extension needs Chrome's `debugger` permission (for the optional CDP tools) and `webNavigation` (for popup tracking); Chrome may ask you to approve them after an update.
