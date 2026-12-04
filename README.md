@@ -54,7 +54,7 @@ About two minutes.
 npx @avifen/chrome-bridge@latest setup
 ```
 
-From the next npm release the package is `@avifen/chrome-bridge`. The old name, `@agent-sh/chrome-bridge`, stays at 0.9.0.
+From the next npm release the package is `@avifen/chrome-bridge`. Until then, `@agent-sh/chrome-bridge` installs 0.9.0, its last version.
 
 `setup` does three things, and is safe to re-run:
 
@@ -69,7 +69,7 @@ From the next npm release the package is `@avifen/chrome-bridge`. The old name, 
 
 Options: `--claude` or `--codex` to register with one client only, `--no-mcp` to skip registration, `--force-mcp` to replace existing entries. Existing entries are left alone by default, so per-tool approval settings you already configured survive.
 
-Prefer a global install? `npm i -g @avifen/chrome-bridge && agent-chrome-bridge setup` does the same thing.
+Prefer a global install? `npm i -g @avifen/chrome-bridge && agent-chrome-bridge setup` does the same thing. If `@agent-sh/chrome-bridge` is installed globally, run `npm uninstall -g @agent-sh/chrome-bridge` first: both install the `agent-chrome-bridge` command, and npm refuses to overwrite it.
 
 **2. Load the extension**
 
