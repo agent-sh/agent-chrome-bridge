@@ -54,7 +54,7 @@ About two minutes.
 npx @avifen/chrome-bridge@latest setup
 ```
 
-From the next npm release the package is `@avifen/chrome-bridge`. Until then, `@agent-sh/chrome-bridge` installs 0.9.0, its last version.
+The npm package is `@avifen/chrome-bridge`. It was `@agent-sh/chrome-bridge` up to 0.9.0; that name gets no further releases for now.
 
 `setup` does three things, and is safe to re-run:
 
